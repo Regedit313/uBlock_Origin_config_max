@@ -1,0 +1,36 @@
+{
+  "timeStamp": 1796511501436,
+  "version": "1.77.4",
+  "userSettings": {
+    "importedLists": [],
+    "popupPanelSections": 31
+  },
+  "selectedFilterLists": [
+    "user-filters",
+    "ublock-filters",
+    "ublock-badware",
+    "ublock-privacy",
+    "ublock-unbreak",
+    "ublock-quick-fixes",
+    "adguard-mobile",
+    "easylist",
+    "easyprivacy",
+    "urlhaus-1",
+    "plowe-0",
+    "FRA-0",
+    "adguard-popup-overlays",
+    "ublock-annoyances",
+    "easylist-annoyances"
+  ],
+  "hiddenSettings": {},
+  "whitelist": [
+    "chrome-extension-scheme",
+    "moz-extension-scheme"
+  ],
+  "dynamicFilteringString": "",
+  "urlFilteringString": "",
+  "hostnameSwitchesString": "no-popups: * true",
+  "userFilters": [
+    ""
+  ]
+}
